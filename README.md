@@ -10,6 +10,6 @@
 
 ## Запуск агента
 
-Відкрити репозиторій у VS Code, відкрити Copilot Chat і виконати `/init`. Перевірка: `/check`.
+Відкрити репозиторій у VS Code, відкрити Copilot Chat і виконати `/lab-init`. Перевірка: `/check`.
 
 Докладніше: docs/usage.md, docs/architecture.md.

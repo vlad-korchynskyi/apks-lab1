@@ -1,5 +1,5 @@
 ---
-name: init
+name: lab-init
 description: Оркестратор повного сценарію.
 agent: build-engineer
 ---

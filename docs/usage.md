@@ -3,7 +3,7 @@
 ## Агент
 1. Встановити Git, Python 3.10+, VS Code з GitHub Copilot.
 2. Відкрити корінь репозиторію.
-3. У Copilot Chat виконати `/init`.
+3. У Copilot Chat виконати `/lab-init`.
 4. Для перевірки виконати `/check`.
 
 ## Складання і тести

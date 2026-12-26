@@ -19,7 +19,9 @@
 | create-build | build-and-test | тести, ci.sh, ci.bat, check.py, dist/ |
 | create-actions | github-actions | ci.yml, що викликає ci.sh, ci.bat |
 | check | немає | звіт PASS або FAIL |
-| init | усі | таблиця результатів |
+| lab-init | усі | таблиця результатів |
+
+Orchestrator `init` запускається як `/lab-init`, щоб уникнути конфлікту з вбудованою командою VS Code.
 
 ## Обробка помилок
 Оркестратор перевіряє кожен крок, при невдачі зупиняється і повідомляє крок та причину.
