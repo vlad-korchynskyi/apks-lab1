@@ -1,0 +1,28 @@
+# Архітектура
+
+## Задача агента
+Відтворювано створити проєкт Hello World, скласти його, протестувати, налаштувати CI та перевірити результат.
+
+## Файли та ролі
+| Файл | Роль |
+|---|---|
+| .github/agents/build-engineer.agent.md | manifest |
+| .github/skills/*/SKILL.md | skills |
+| .github/prompts/*.prompt.md | commands |
+| .github/prompts/init.prompt.md | orchestrator |
+
+## Commands і skills
+| Command | Skill | Результат і дані для наступного кроку |
+|---|---|---|
+| git-init | немає | репозиторій, .gitignore |
+| create-project | project-scaffold | src/hello.py, скрипти запуску |
+| create-build | build-and-test | тести, ci.sh, ci.bat, check.py, dist/ |
+| create-actions | github-actions | ci.yml, що викликає ci.sh, ci.bat |
+| check | немає | звіт PASS або FAIL |
+| init | усі | таблиця результатів |
+
+## Обробка помилок
+Оркестратор перевіряє кожен крок, при невдачі зупиняється і повідомляє крок та причину.
+
+## Відповідність структурі з методички
+Замість CMakeLists.txt для Python використано requirements.txt, ci.sh та ci.bat.
