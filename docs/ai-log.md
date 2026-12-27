@@ -27,4 +27,4 @@
 ## Виправлення runner macOS (Copilot)
 Помилка: job `macos-latest` у GitHub Actions не отримував runner і зависав у черзі.
 
-Рішення: замінено `macos-latest` на конкретний runner `macos-15` у workflow, перевірці та шаблонах skills.
+Рішення: спочатку замінено `macos-latest` на конкретний runner `macos-15`, але для робочої матриці обрано Intel runner `macos-15-intel`. Це оновлено у workflow, перевірці та шаблонах skills.

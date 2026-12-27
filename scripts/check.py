@@ -42,7 +42,7 @@ try:
     text = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
     data = yaml.safe_load(text)
     systems = data["jobs"]["build"]["strategy"]["matrix"]["os"]
-    report("workflow matrix", set(systems) == {"ubuntu-latest", "windows-latest", "macos-15"})
+    report("workflow matrix", set(systems) == {"ubuntu-latest", "windows-latest", "macos-15-intel"})
     report("workflow scripts", "ci.sh" in text and "ci.bat" in text)
 except Exception as error:
     report(f"workflow yaml: {error}", False)
