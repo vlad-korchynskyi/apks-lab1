@@ -26,5 +26,8 @@ Orchestrator `init` запускається як `/lab-init`, щоб уникн
 ## Обробка помилок
 Оркестратор перевіряє кожен крок, при невдачі зупиняється і повідомляє крок та причину.
 
+## CI для macOS
+У GitHub Actions runner `macos-latest` може залишити job у черзі без доступного виконання. Тому матриця CI використовує конкретний Intel runner `macos-15-intel`.
+
 ## Відповідність структурі з методички
 Замість CMakeLists.txt для Python використано requirements.txt, ci.sh та ci.bat.
